@@ -35,5 +35,14 @@ When working with real-world data (like the `Cars93.csv` dataset), it is crucial
 
 ---
 
+## Execution Screenshots
+
+*Below is the output generated upon exploring the dataset:*
+
+<img width="415" height="262" alt="Screenshot 2026-03-06 105352" src="https://github.com/user-attachments/assets/f9181c5a-5507-4d88-9062-539e8f126110" />
+
+
+---
+
 ## Conclusion
 In this experiment, we expanded our knowledge of the Pandas library by focusing on dataset input/output (I/O) and initial data profiling. We successfully learned how to create a dataset from a Python dictionary and export it to a CSV file. Furthermore, we imported a real-world external dataset (`Cars93.csv`) and utilized essential EDA commands to assess its shape, extract statistical summaries, and identify data quality issues such as missing values and duplicate records. These steps form the standard preliminary workflow for any Data Science or Machine Learning project.
